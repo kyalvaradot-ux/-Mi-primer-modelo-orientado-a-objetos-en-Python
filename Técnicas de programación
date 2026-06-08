@@ -1,0 +1,32 @@
+# Taller Práctico - Mi primer modelo orientado a objetos en Python
+
+class Estudiante:
+
+    def __init__(self, nombre, edad, carrera):
+        self.nombre = nombre
+        self.edad = edad
+        self.carrera = carrera
+
+    def mostrar_informacion(self):
+        print("Nombre:", self.nombre)
+        print("Edad:", self.edad)
+        print("Carrera:", self.carrera)
+
+    def estudiar(self):
+        print(self.nombre + " está estudiando Programación Orientada a Objetos.")
+
+
+# Creación de objetos
+estudiante1 = Estudiante("Kelly Alvarado", 18, "Tecnologías de la Información")
+estudiante2 = Estudiante("María López", 20, "Ingeniería de Software")
+
+# Uso de los métodos
+print("===== DATOS DEL ESTUDIANTE 1 =====")
+estudiante1.mostrar_informacion()
+estudiante1.estudiar()
+
+print()
+
+print("===== DATOS DEL ESTUDIANTE 2 =====")
+estudiante2.mostrar_informacion()
+estudiante2.estudiar()
